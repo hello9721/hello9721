@@ -54,20 +54,20 @@ I am also getting more familiar with Tailwind CSS. ✨
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 November 2026 - To: 07 December 2026
+From: 01 December 2026 - To: 08 December 2026
 
-Total Time: 22 hrs 57 mins
+Total Time: 15 hrs 50 mins
 
-TypeScript        15 hrs 29 mins        ████████████████▓░░░░░░░░   66.94 %
-CSS               1 hr 54 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 %
-Bash              1 hr 14 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.35 %
-SQL               49 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 %
-JSON              49 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 %
-Text              41 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.01 %
-Markdown          28 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.04 %
-JavaScript        18 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.36 %
-Image (png)       15 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.15 %
-Kotlin            15 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.10 %
+TypeScript        11 hrs 7 mins         █████████████████▒░░░░░░░   69.59 %
+CSS               1 hr 17 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 %
+SQL               33 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 %
+Markdown          31 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.33 %
+Bash              28 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.95 %
+Text              25 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.63 %
+JSON              21 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.22 %
+Kotlin            15 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.60 %
+JavaScript        12 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.34 %
+HTML              9 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.95 %
 ```
 
 <!--END_SECTION:waka-->
