@@ -54,17 +54,14 @@ I am also getting more familiar with Tailwind CSS. ✨
 <!--START_SECTION:waka-->
 
 ```txt
-From: 08 December 2026 - To: 15 December 2026
+From: 09 December 2026 - To: 16 December 2026
 
-Total Time: 37 mins
+Total Time: 7 mins
 
-TypeScript   18 mins               ████████████▓░░░░░░░░░░░░   50.64 %
-Bash         11 mins               ███████▓░░░░░░░░░░░░░░░░░   30.46 %
-Markdown     4 mins                ██▓░░░░░░░░░░░░░░░░░░░░░░   10.76 %
-XML          1 min                 █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 %
-Kotlin       1 min                 █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 %
-Other        0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 %
-JavaScript   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 %
+TypeScript   4 mins                ████████████████▒░░░░░░░░   65.89 %
+Markdown     2 mins                ███████▒░░░░░░░░░░░░░░░░░   29.51 %
+Kotlin       0 secs                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.25 %
+JavaScript   0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.35 %
 ```
 
 <!--END_SECTION:waka-->
